@@ -5,85 +5,88 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PIDGE — the Paris pigeon</title>
 <meta name="description" content="Pidge lives here. Feed him, keep him alive, make him grow. The community feeds him. The community makes him grow.">
-<meta name="theme-color" content="#a9d3ee">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='38' r='22' fill='%236d7788'/%3E%3Cellipse cx='29' cy='17' rx='23' ry='10' fill='%23c42a26'/%3E%3Ccircle cx='24' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='41' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='25' cy='35' r='3.6' fill='%231c1f3b'/%3E%3Ccircle cx='40' cy='35' r='3.6' fill='%231c1f3b'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#547399">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23FFC531'/%3E%3Ccircle cx='32' cy='42' r='22' fill='%236d7788'/%3E%3Cellipse cx='29' cy='17' rx='23' ry='10' fill='%23E23E3E'/%3E%3Ccircle cx='24' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='41' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='25' cy='35' r='3.6' fill='%231c1f3b'/%3E%3Ccircle cx='40' cy='35' r='3.6' fill='%231c1f3b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 <!-- ANALYTICS_ICI : coller la ligne GoatCounter juste sous ce commentaire (voir README.md, « Statistiques »). Sans cookie, sans bandeau. -->
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="heart" viewBox="0 0 24 22"><path d="M12 21C5 15.5 1.5 11.5 1.5 7.2 1.5 3.9 4 1.5 7 1.500c2 0 3.9 1.1 5 3 1.100-1.9 3-3 5-3 3 0 5.5 2.4 5.5 5.7 0 4.300-3.5 8.300-10.5 13.800z"/></symbol><symbol id="lock" viewBox="0 0 24 28"><path d="M5 12V8a7 7 0 0 1 14 0v4h1.500A1.5 1.5 0 0 1 22 13.500v12A1.5 1.5 0 0 1 20.5 27h-17A1.5 1.5 0 0 1 2 25.500v-12A1.5 1.5 0 0 1 3.5 12zm3.5 0h7V8a3.5 3.5 0 0 0-7 0z"/></symbol></svg>
 
-<main>
-<section class="hero" id="top">
-  <svg class="paris" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <g transform="translate(0 -118)">
-    <g fill="#8fb4d6" opacity=".85" fill-rule="evenodd"><path d="M714 118h4l1 26 4 40h5v8h-4c2 50 7 92 15 132h7v11h-5c10 62 30 118 66 170h-49c-4-38-20-58-42-58s-38 20-42 58h-49c36-52 56-108 66-170h-5v-11h7c8-40 13-82 15-132h-4v-8h5l4-40zM702 335c-3 22-8 43-15 62h58c-7-19-12-40-15-62zM712 215l-7 98h22l-7-98z"/></g>
-    <g fill="#7f9fc4"><path d="M0 520V392l40-46h150l34 46v128zM250 520V372l34-40h128l30 40v148zM470 520V400l30-34h170l30 34v120zM720 520V384l30-38h110l28 38v136zM1030 520V378l34-42h136v184z"/><path d="M62 346v-34h26v34zM150 346v-26h18v26zM310 332v-32h22v32zM560 366v-30h30v30zM780 346v-34h20v34zM1090 336v-30h28v30z"/></g>
-    <g fill="#c98f6b"><path d="M64 312v-14h8v14zM76 312v-14h8v14zM312 300v-13h7v13zM322 300v-13h7v13zM564 336v-13h8v13zM576 336v-13h8v13zM782 312v-13h7v13zM791 312v-13h7v13zM1094 306v-13h8v13zM1106 306v-13h8v13z"/></g>
-    <g fill="#ffe3a3" opacity=".9"><path d="M60 374h20v26H60zM110 374h20v26h-20zM300 362h18v24h-18zM350 362h18v24h-18zM520 394h20v24h-20zM620 394h20v24h-20zM770 374h18v24h-18zM820 374h18v24h-18zM1080 366h20v26h-20zM1140 366h20v26h-20z"/></g>
-    </g>
-    <path fill="#e8c497" d="M0 520V322h1200v198z"/><path fill="#fbe3bd" d="M0 322h1200v14H0z"/><path fill="none" stroke="#d3a873" stroke-width="3" d="M0 408h1200M0 470h1200M120 336l-44 184M330 336l-24 184M520 336l-9 184M690 336l11 184M880 336l26 184M1080 336l44 184"/>
-  </svg>
+<main class="app" id="top">
   <button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 28 24" aria-hidden="true"><path fill="currentColor" d="M2 8h5l7-6v20l-7-6H2z"/><path class="on" d="M18 7.5c2.5 2.5 2.5 6.5 0 9M21.5 4c4.5 4.5 4.5 11.5 0 16"/><path class="off" d="M18.5 8.5l7 7M25.5 8.5l-7 7"/></svg></button>
   <header>
-    <h1><b>PIDGE</b> <span>the Paris pigeon</span></h1>
+    <h1 aria-label="PIDGE, the Paris pigeon">
+      <svg class="glass" viewBox="0 0 700 236" aria-hidden="true">
+        <defs>
+          <filter id="verre" x="-6%" y="-12%" width="112%" height="130%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+            <feTurbulence type="fractalNoise" baseFrequency=".011 .019" numOctaves="2" seed="7" result="n"/>
+            <feComponentTransfer in="b" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+            <feFlood flood-color="#5B7DA6" flood-opacity=".46"/><feComposite in2="inv" operator="in" result="bord"/>
+            <feDisplacementMap in="bord" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/><feComposite in2="SourceAlpha" operator="in" result="refraction"/>
+            <feSpecularLighting in="b" surfaceScale="7" specularConstant="1.1" specularExponent="26" lighting-color="#fff"><feDistantLight azimuth="238" elevation="46"/></feSpecularLighting><feComposite in2="SourceAlpha" operator="in" result="gloss"/>
+            <feSpecularLighting in="b" surfaceScale="5" specularConstant=".7" specularExponent="34" lighting-color="#fff"><feDistantLight azimuth="58" elevation="42"/></feSpecularLighting><feComposite in2="SourceAlpha" operator="in" result="gloss2"/>
+            <feGaussianBlur in="SourceAlpha" stdDeviation="11"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feColorMatrix values="0 0 0 0 .118 0 0 0 0 .165 0 0 0 0 .29 0 0 0 1 0" result="ombre"/>
+            <feMerge><feMergeNode in="ombre"/><feMergeNode in="SourceGraphic"/><feMergeNode in="refraction"/><feMergeNode in="gloss"/><feMergeNode in="gloss2"/></feMerge>
+          </filter>
+          <radialGradient id="feutre" cx=".38" cy=".25" r=".85"><stop offset="0" stop-color="#ee5a56"/><stop offset=".5" stop-color="#E23E3E"/><stop offset="1" stop-color="#b92c30"/></radialGradient>
+        </defs>
+        <text x="40" y="204" textLength="620" lengthAdjust="spacing" filter="url(#verre)">PIDGE</text>
+        <g transform="translate(86 66) rotate(-15)"><path d="M-3-37q2-13 9-16 5 2 3 6-4 3-4 11z" fill="#b92c30"/><path d="M-58-3C-70-27-32-43 4-42 42-41 68-26 60-5 56 6 34 8 0 8S-52 8-58-3z" fill="url(#feutre)"/><path d="M-45 1C-20 9 24 9 47 0 46 12 26 15 0 15S-44 12-45 1z" fill="#a32529"/></g>
+      </svg>
+      <span>the Paris pigeon</span>
+    </h1>
     <p class="lead">The community feeds him. The community makes him grow.</p>
   </header>
   <div class="stage" id="stage">
-    <div class="life"><div class="hearts" id="hearts" role="img" aria-label="Pidge's life"></div><p>Every unfollow costs Pidge 1 <svg class="mini-heart" aria-label="heart"><use href="#heart"/></svg></p></div>
+    <svg class="paris" viewBox="0 0 1400 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="loin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ba7c6"/><stop offset="1" stop-color="#c3d3e1"/></linearGradient><linearGradient id="pres" gradientUnits="userSpaceOnUse" x1="0" y1="440" x2="0" y2="620"><stop offset="0" stop-color="#5B7DA6"/><stop offset="1" stop-color="#8aa5c2"/></linearGradient><filter id="flou" x="-2%" y="-2%" width="104%" height="104%"><feGaussianBlur stdDeviation="1.7"/></filter></defs>
+      <g filter="url(#flou)"><g fill="#7f9dbf" transform="translate(64 0)"><path fill-rule="evenodd" d="M826 150h4l1.5 24 3.5 42h5v8h-4c3 58 9 104 18 148h8v12h-5c12 74 36 142 78 206v30h-62c-5-46-23-70-45-70s-40 24-45 70h-62v-30c42-64 66-132 78-206h-5v-12h8c9-44 15-90 18-148h-4v-8h5l3.5-42zM816 400c-4 28-10 54-19 78h62c-9-24-15-50-19-78zM825 246l-8 126h22l-8-126z"/></g><g fill="#a9bfd5"><path d="M-10 620V414q3-44 17-61h128q14 17 17 61V620z"/><path d="M16 357v-25h22v25z"/><path d="M112 357v-30h22v30z"/><path d="M149 620V461q3-44 15-60h98q12 17 15 60V620z"/><path d="M175 405v-27h22v27z"/><path d="M275 620V466q3-39 13-54h101q10 15 13 54V620z"/><path d="M300 416v-26h22v26z"/><path d="M400 620V476q3-41 14-57h163q11 16 14 57V620z"/><path d="M431 423v-25h22v25z"/><path d="M546 423v-29h22v29z"/><path d="M590 620V461q3-41 17-57h153q14 16 17 57V620z"/><path d="M620 408v-21h22v21z"/><path d="M732 408v-20h22v20z"/><path d="M775 620V481q3-43 14-60h106q11 17 14 60V620z"/><path d="M796 425v-27h22v27z"/><path d="M877 425v-22h22v22z"/><path d="M907 620V442q3-40 16-55h101q13 15 16 55V620z"/><path d="M928 391v-25h22v25z"/><path d="M1008 391v-23h22v23z"/><path d="M1038 620V473q3-42 14-59h146q11 16 14 59V620z"/><path d="M1066 418v-23h22v23z"/><path d="M1170 418v-23h22v23z"/><path d="M1210 620V412q3-43 14-60h83q11 17 14 60V620z"/><path d="M1232 356v-30h22v30z"/><path d="M1320 620V479q3-46 17-63h119q14 18 17 63V620z"/><path d="M1344 420v-20h22v20z"/><path d="M1436 420v-23h22v23z"/><rect x="18" y="323" width="5" height="10" rx="1.5"/><rect x="25" y="323" width="5" height="10" rx="1.5"/><rect x="32" y="323" width="5" height="10" rx="1.5"/><rect x="114" y="318" width="5" height="10" rx="1.5"/><rect x="121" y="318" width="5" height="10" rx="1.5"/><rect x="128" y="318" width="5" height="10" rx="1.5"/><rect x="177" y="369" width="5" height="10" rx="1.5"/><rect x="184" y="369" width="5" height="10" rx="1.5"/><rect x="191" y="369" width="5" height="10" rx="1.5"/><rect x="302" y="381" width="5" height="10" rx="1.5"/><rect x="309" y="381" width="5" height="10" rx="1.5"/><rect x="316" y="381" width="5" height="10" rx="1.5"/><rect x="433" y="389" width="5" height="10" rx="1.5"/><rect x="440" y="389" width="5" height="10" rx="1.5"/><rect x="447" y="389" width="5" height="10" rx="1.5"/><rect x="548" y="385" width="5" height="10" rx="1.5"/><rect x="555" y="385" width="5" height="10" rx="1.5"/><rect x="562" y="385" width="5" height="10" rx="1.5"/><rect x="622" y="378" width="5" height="10" rx="1.5"/><rect x="629" y="378" width="5" height="10" rx="1.5"/><rect x="636" y="378" width="5" height="10" rx="1.5"/><rect x="734" y="379" width="5" height="10" rx="1.5"/><rect x="741" y="379" width="5" height="10" rx="1.5"/><rect x="748" y="379" width="5" height="10" rx="1.5"/><rect x="798" y="389" width="5" height="10" rx="1.5"/><rect x="805" y="389" width="5" height="10" rx="1.5"/><rect x="812" y="389" width="5" height="10" rx="1.5"/><rect x="879" y="394" width="5" height="10" rx="1.5"/><rect x="886" y="394" width="5" height="10" rx="1.5"/><rect x="893" y="394" width="5" height="10" rx="1.5"/><rect x="930" y="357" width="5" height="10" rx="1.5"/><rect x="937" y="357" width="5" height="10" rx="1.5"/><rect x="944" y="357" width="5" height="10" rx="1.5"/><rect x="1010" y="359" width="5" height="10" rx="1.5"/><rect x="1017" y="359" width="5" height="10" rx="1.5"/><rect x="1024" y="359" width="5" height="10" rx="1.5"/><rect x="1068" y="386" width="5" height="10" rx="1.5"/><rect x="1075" y="386" width="5" height="10" rx="1.5"/><rect x="1082" y="386" width="5" height="10" rx="1.5"/><rect x="1172" y="386" width="5" height="10" rx="1.5"/><rect x="1179" y="386" width="5" height="10" rx="1.5"/><rect x="1186" y="386" width="5" height="10" rx="1.5"/><rect x="1234" y="317" width="5" height="10" rx="1.5"/><rect x="1241" y="317" width="5" height="10" rx="1.5"/><rect x="1248" y="317" width="5" height="10" rx="1.5"/><rect x="1346" y="391" width="5" height="10" rx="1.5"/><rect x="1353" y="391" width="5" height="10" rx="1.5"/><rect x="1360" y="391" width="5" height="10" rx="1.5"/><rect x="1438" y="388" width="5" height="10" rx="1.5"/><rect x="1445" y="388" width="5" height="10" rx="1.5"/><rect x="1452" y="388" width="5" height="10" rx="1.5"/></g></g>
+      <g fill="url(#pres)"><path d="M-40 620V517q3-38 16-53h77q13 15 16 53V620z"/><path d="M-18 468v-25h22v25z"/><path d="M69 620V559q3-43 14-60h149q11 17 14 60V620z"/><path d="M97 503v-21h22v21z"/><path d="M203 503v-24h22v24z"/><path d="M244 620V557q3-35 16-48h124q13 14 16 48V620z"/><path d="M269 513v-20h22v20z"/><path d="M363 513v-26h22v26z"/><path d="M399 620V560q3-42 13-58h140q10 16 13 58V620z"/><path d="M426 506v-26h22v26z"/><path d="M525 506v-32h22v32z"/><path d="M564 620V529q3-41 13-58h95q10 16 13 58V620z"/><path d="M588 475v-25h22v25z"/><path d="M683 620V575q3-37 18-51h95q15 14 18 51V620z"/><path d="M704 528v-30h22v30z"/><path d="M783 528v-24h22v24z"/><path d="M813 620V547q3-36 18-49h70q15 14 18 49V620z"/><path d="M834 502v-27h22v27z"/><path d="M918 620V559q3-34 13-47h151q10 13 13 47V620z"/><path d="M946 516v-25h22v25z"/><path d="M1053 516v-20h22v20z"/><path d="M1094 620V543q3-44 14-61h153q11 17 14 61V620z"/><path d="M1123 486v-21h22v21z"/><path d="M1232 486v-23h22v23z"/><path d="M1275 620V539q3-33 14-46h157q11 13 14 46V620z"/><path d="M1305 497v-27h22v27z"/><path d="M1416 497v-22h22v22z"/></g><g fill="#b98f86"><rect x="-16" y="434" width="5" height="10" rx="1.5"/><rect x="-9" y="434" width="5" height="10" rx="1.5"/><rect x="-2" y="434" width="5" height="10" rx="1.5"/><rect x="99" y="473" width="5" height="10" rx="1.5"/><rect x="106" y="473" width="5" height="10" rx="1.5"/><rect x="113" y="473" width="5" height="10" rx="1.5"/><rect x="205" y="470" width="5" height="10" rx="1.5"/><rect x="212" y="470" width="5" height="10" rx="1.5"/><rect x="219" y="470" width="5" height="10" rx="1.5"/><rect x="271" y="484" width="5" height="10" rx="1.5"/><rect x="278" y="484" width="5" height="10" rx="1.5"/><rect x="285" y="484" width="5" height="10" rx="1.5"/><rect x="365" y="478" width="5" height="10" rx="1.5"/><rect x="372" y="478" width="5" height="10" rx="1.5"/><rect x="379" y="478" width="5" height="10" rx="1.5"/><rect x="428" y="471" width="5" height="10" rx="1.5"/><rect x="435" y="471" width="5" height="10" rx="1.5"/><rect x="442" y="471" width="5" height="10" rx="1.5"/><rect x="527" y="465" width="5" height="10" rx="1.5"/><rect x="534" y="465" width="5" height="10" rx="1.5"/><rect x="541" y="465" width="5" height="10" rx="1.5"/><rect x="590" y="441" width="5" height="10" rx="1.5"/><rect x="597" y="441" width="5" height="10" rx="1.5"/><rect x="604" y="441" width="5" height="10" rx="1.5"/><rect x="706" y="489" width="5" height="10" rx="1.5"/><rect x="713" y="489" width="5" height="10" rx="1.5"/><rect x="720" y="489" width="5" height="10" rx="1.5"/><rect x="785" y="495" width="5" height="10" rx="1.5"/><rect x="792" y="495" width="5" height="10" rx="1.5"/><rect x="799" y="495" width="5" height="10" rx="1.5"/><rect x="836" y="466" width="5" height="10" rx="1.5"/><rect x="843" y="466" width="5" height="10" rx="1.5"/><rect x="850" y="466" width="5" height="10" rx="1.5"/><rect x="948" y="482" width="5" height="10" rx="1.5"/><rect x="955" y="482" width="5" height="10" rx="1.5"/><rect x="962" y="482" width="5" height="10" rx="1.5"/><rect x="1055" y="487" width="5" height="10" rx="1.5"/><rect x="1062" y="487" width="5" height="10" rx="1.5"/><rect x="1069" y="487" width="5" height="10" rx="1.5"/><rect x="1125" y="456" width="5" height="10" rx="1.5"/><rect x="1132" y="456" width="5" height="10" rx="1.5"/><rect x="1139" y="456" width="5" height="10" rx="1.5"/><rect x="1234" y="454" width="5" height="10" rx="1.5"/><rect x="1241" y="454" width="5" height="10" rx="1.5"/><rect x="1248" y="454" width="5" height="10" rx="1.5"/><rect x="1307" y="461" width="5" height="10" rx="1.5"/><rect x="1314" y="461" width="5" height="10" rx="1.5"/><rect x="1321" y="461" width="5" height="10" rx="1.5"/><rect x="1418" y="466" width="5" height="10" rx="1.5"/><rect x="1425" y="466" width="5" height="10" rx="1.5"/><rect x="1432" y="466" width="5" height="10" rx="1.5"/></g><g fill="#4d6e97"><path d="M-26 515v-24q13-13 26 0v24z"/><path d="M30 515v-24q13-13 26 0v24z"/><path d="M-43 517h116v5h-116z"/><path d="M85 557v-24q13-13 26 0v24z"/><path d="M144 557v-24q13-13 26 0v24z"/><path d="M203 557v-24q13-13 26 0v24z"/><path d="M66 559h182v5h-182z"/><path d="M270 555v-24q13-13 26 0v24z"/><path d="M348 555v-24q13-13 26 0v24z"/><path d="M241 557h162v5h-162z"/><path d="M428 558v-24q13-13 26 0v24z"/><path d="M510 558v-24q13-13 26 0v24z"/><path d="M396 560h172v5h-172z"/><path d="M581 527v-24q13-13 26 0v24z"/><path d="M641 527v-24q13-13 26 0v24z"/><path d="M561 529h126v5h-126z"/><path d="M703 573v-24q13-13 26 0v24z"/><path d="M768 573v-24q13-13 26 0v24z"/><path d="M680 575h137v5h-137z"/><path d="M826 545v-24q13-13 26 0v24z"/><path d="M880 545v-24q13-13 26 0v24z"/><path d="M810 547h112v5h-112z"/><path d="M934 557v-24q13-13 26 0v24z"/><path d="M994 557v-24q13-13 26 0v24z"/><path d="M1052 557v-24q13-13 26 0v24z"/><path d="M915 559h183v5h-183z"/><path d="M1111 541v-24q13-13 26 0v24z"/><path d="M1172 541v-24q13-13 26 0v24z"/><path d="M1233 541v-24q13-13 26 0v24z"/><path d="M1091 543h188v5h-188z"/><path d="M1293 537v-24q13-13 26 0v24z"/><path d="M1354 537v-24q13-13 26 0v24z"/><path d="M1416 537v-24q13-13 26 0v24z"/><path d="M1272 539h191v5h-191z"/></g><g fill="#F6EDD8" opacity=".82"><rect x="-22" y="493" width="18" height="22" rx="7"/><rect x="-22" y="535" width="18" height="28" rx="2.5"/><rect x="-22" y="581" width="18" height="28" rx="2.5"/><rect x="-22" y="627" width="18" height="28" rx="2.5"/><rect x="34" y="493" width="18" height="22" rx="7"/><rect x="34" y="535" width="18" height="28" rx="2.5"/><rect x="34" y="581" width="18" height="28" rx="2.5"/><rect x="34" y="627" width="18" height="28" rx="2.5"/><rect x="89" y="535" width="18" height="22" rx="7"/><rect x="89" y="577" width="18" height="28" rx="2.5"/><rect x="89" y="623" width="18" height="28" rx="2.5"/><rect x="89" y="669" width="18" height="28" rx="2.5"/><rect x="148" y="535" width="18" height="22" rx="7"/><rect x="148" y="577" width="18" height="28" rx="2.5"/><rect x="148" y="623" width="18" height="28" rx="2.5"/><rect x="148" y="669" width="18" height="28" rx="2.5"/><rect x="207" y="535" width="18" height="22" rx="7"/><rect x="207" y="577" width="18" height="28" rx="2.5"/><rect x="207" y="623" width="18" height="28" rx="2.5"/><rect x="207" y="669" width="18" height="28" rx="2.5"/><rect x="274" y="533" width="18" height="22" rx="7"/><rect x="274" y="575" width="18" height="28" rx="2.5"/><rect x="274" y="621" width="18" height="28" rx="2.5"/><rect x="274" y="667" width="18" height="28" rx="2.5"/><rect x="352" y="533" width="18" height="22" rx="7"/><rect x="352" y="575" width="18" height="28" rx="2.5"/><rect x="352" y="621" width="18" height="28" rx="2.5"/><rect x="352" y="667" width="18" height="28" rx="2.5"/><rect x="432" y="536" width="18" height="22" rx="7"/><rect x="432" y="578" width="18" height="28" rx="2.5"/><rect x="432" y="624" width="18" height="28" rx="2.5"/><rect x="432" y="670" width="18" height="28" rx="2.5"/><rect x="514" y="536" width="18" height="22" rx="7"/><rect x="514" y="578" width="18" height="28" rx="2.5"/><rect x="514" y="624" width="18" height="28" rx="2.5"/><rect x="514" y="670" width="18" height="28" rx="2.5"/><rect x="585" y="505" width="18" height="22" rx="7"/><rect x="585" y="547" width="18" height="28" rx="2.5"/><rect x="585" y="593" width="18" height="28" rx="2.5"/><rect x="585" y="639" width="18" height="28" rx="2.5"/><rect x="645" y="505" width="18" height="22" rx="7"/><rect x="645" y="547" width="18" height="28" rx="2.5"/><rect x="645" y="593" width="18" height="28" rx="2.5"/><rect x="645" y="639" width="18" height="28" rx="2.5"/><rect x="707" y="551" width="18" height="22" rx="7"/><rect x="707" y="593" width="18" height="28" rx="2.5"/><rect x="707" y="639" width="18" height="28" rx="2.5"/><rect x="707" y="685" width="18" height="28" rx="2.5"/><rect x="772" y="551" width="18" height="22" rx="7"/><rect x="772" y="593" width="18" height="28" rx="2.5"/><rect x="772" y="639" width="18" height="28" rx="2.5"/><rect x="772" y="685" width="18" height="28" rx="2.5"/><rect x="830" y="523" width="18" height="22" rx="7"/><rect x="830" y="565" width="18" height="28" rx="2.5"/><rect x="830" y="611" width="18" height="28" rx="2.5"/><rect x="830" y="657" width="18" height="28" rx="2.5"/><rect x="884" y="523" width="18" height="22" rx="7"/><rect x="884" y="565" width="18" height="28" rx="2.5"/><rect x="884" y="611" width="18" height="28" rx="2.5"/><rect x="884" y="657" width="18" height="28" rx="2.5"/><rect x="938" y="535" width="18" height="22" rx="7"/><rect x="938" y="577" width="18" height="28" rx="2.5"/><rect x="938" y="623" width="18" height="28" rx="2.5"/><rect x="938" y="669" width="18" height="28" rx="2.5"/><rect x="998" y="535" width="18" height="22" rx="7"/><rect x="998" y="577" width="18" height="28" rx="2.5"/><rect x="998" y="623" width="18" height="28" rx="2.5"/><rect x="998" y="669" width="18" height="28" rx="2.5"/><rect x="1056" y="535" width="18" height="22" rx="7"/><rect x="1056" y="577" width="18" height="28" rx="2.5"/><rect x="1056" y="623" width="18" height="28" rx="2.5"/><rect x="1056" y="669" width="18" height="28" rx="2.5"/><rect x="1115" y="519" width="18" height="22" rx="7"/><rect x="1115" y="561" width="18" height="28" rx="2.5"/><rect x="1115" y="607" width="18" height="28" rx="2.5"/><rect x="1115" y="653" width="18" height="28" rx="2.5"/><rect x="1176" y="519" width="18" height="22" rx="7"/><rect x="1176" y="561" width="18" height="28" rx="2.5"/><rect x="1176" y="607" width="18" height="28" rx="2.5"/><rect x="1176" y="653" width="18" height="28" rx="2.5"/><rect x="1237" y="519" width="18" height="22" rx="7"/><rect x="1237" y="561" width="18" height="28" rx="2.5"/><rect x="1237" y="607" width="18" height="28" rx="2.5"/><rect x="1237" y="653" width="18" height="28" rx="2.5"/><rect x="1297" y="515" width="18" height="22" rx="7"/><rect x="1297" y="557" width="18" height="28" rx="2.5"/><rect x="1297" y="603" width="18" height="28" rx="2.5"/><rect x="1297" y="649" width="18" height="28" rx="2.5"/><rect x="1358" y="515" width="18" height="22" rx="7"/><rect x="1358" y="557" width="18" height="28" rx="2.5"/><rect x="1358" y="603" width="18" height="28" rx="2.5"/><rect x="1358" y="649" width="18" height="28" rx="2.5"/><rect x="1420" y="515" width="18" height="22" rx="7"/><rect x="1420" y="557" width="18" height="28" rx="2.5"/><rect x="1420" y="603" width="18" height="28" rx="2.5"/><rect x="1420" y="649" width="18" height="28" rx="2.5"/></g>
+    </svg>
     <canvas id="pidge" tabindex="0" role="button" aria-label="Pidge, a 3D pigeon. Tap him."></canvas>
     <p class="bubble" id="bubble" role="status"></p>
     <p class="nogl" id="nogl" hidden>Pidge needs a browser with 3D to show up. His counters still work below.</p>
+    <div class="play"><button type="button" id="feed" class="btn">FEED PIDGE</button><button type="button" id="coo" class="btn night">COO</button></div>
   </div>
-  <div class="play"><button type="button" id="feed" class="btn yellow">FEED PIDGE</button><button type="button" id="coo" class="btn white">COO</button></div>
-</section>
 
-<section class="panel food" aria-labelledby="t-food">
-  <h2 id="t-food">TODAY'S FOOD</h2>
-  <div class="loaf" id="food" role="progressbar" aria-labelledby="t-food"><i></i><em></em></div>
-  <p class="count"><b id="likes">–</b> / <span id="likesGoal">500</span> likes today</p>
-  <p class="yum" id="yum" aria-live="polite"></p>
-  <a class="btn red big" id="likeBtn" target="_blank" rel="noopener"><span>FEED PIDGE = LIKE TODAY'S REEL&nbsp;<svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></span></a>
-</section>
+  <div class="board">
+    <div class="life"><div class="hearts" id="hearts" role="img" aria-label="Pidge's life"></div><p>Every unfollow costs Pidge 1 <svg class="mini-heart" aria-label="heart"><use href="#heart"/></svg></p></div>
 
-<section class="panel survival" aria-labelledby="t-surv">
-  <h2 id="t-surv">TODAY'S SURVIVAL</h2>
-  <div class="meter" id="surv" role="progressbar" aria-labelledby="t-surv"><i></i></div>
-  <p class="count"><b id="newF">–</b> / <span id="newGoal">5</span> new followers today</p>
-  <p class="note" id="survNote"></p>
-  <a class="btn yellow big" id="saveBtn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">SAVE PIDGE = FOLLOW @pidgeparis</a>
-</section>
+    <div class="gauges">
+      <section class="food" aria-labelledby="t-food"><h2 id="t-food">Today's food</h2><div class="loaf" id="food" role="progressbar" aria-labelledby="t-food"><i></i><em></em></div><p class="count"><b id="likes">–</b> / <span id="likesGoal">50</span> likes today</p></section>
+      <section class="survival" aria-labelledby="t-surv"><h2 id="t-surv">Today's survival</h2><div class="meter" id="surv" role="progressbar" aria-labelledby="t-surv"><i></i></div><p class="count"><b id="newF">–</b> / <span id="newGoal">5</span> new followers today</p></section>
+    </div>
 
-<section class="panel evolve" aria-labelledby="t-evo">
-  <h2 id="t-evo">PIDGE GROWS UP</h2>
-  <p class="count"><b id="followers">–</b> followers</p>
-  <p class="note" id="nextStage"></p>
-  <ol class="stages" id="stages"></ol>
-  <a class="btn red big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">HELP PIDGE EVOLVE = FOLLOW @pidgeparis</a>
-</section>
+    <button type="button" class="row" data-sheet="evolve"><span class="line"><b><span id="followers">–</span> followers</b><span id="nextStage"></span></span><span class="strip" id="strip"></span></button>
+    <button type="button" class="row" data-sheet="goalsheet"><span class="line"><b>Community goals</b><span id="nextGoal"></span></span><span class="chips" id="chips"></span></button>
 
-<section class="panel goals" aria-labelledby="t-goals">
-  <h2 id="t-goals">COMMUNITY GOALS</h2>
-  <p class="note">Reach a goal together. Unlock a special video.</p>
-  <ul class="cards" id="goals"></ul>
-  <a class="btn yellow big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">UNLOCK THE NEXT VIDEO = FOLLOW @pidgeparis</a>
-</section>
-
-<section class="panel reel" aria-labelledby="t-reel">
-  <h2 id="t-reel">TODAY'S REEL</h2>
-  <a class="ticket" id="reel" target="_blank" rel="noopener"><img id="reelPic" alt="" width="150" height="150"><span><b id="reelTitle">Watch it on Instagram</b><small id="reelDate"></small></span></a>
-</section>
+    <div class="cta">
+      <a class="btn" id="likeBtn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener"><span>FEED PIDGE = LIKE TODAY'S REEL&nbsp;<svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></span></a>
+      <a class="btn" id="saveBtn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">SAVE PIDGE = FOLLOW @pidgeparis</a>
+    </div>
+    <p class="sr" id="survNote"></p><p class="sr" id="yum" aria-live="polite"></p>
+  </div>
 </main>
 
-<footer>
-  <a class="btn white big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">Follow @pidgeparis</a>
-  <p id="updated"></p>
-  <p class="credits">Made in Paris for @pidgeparis. 3D: three.js (MIT). Font: Anton (OFL).</p>
-</footer>
+<dialog class="sheet" id="evolve" aria-labelledby="t-evo"><div class="in">
+  <button type="button" class="close" aria-label="Close">×</button>
+  <h2 id="t-evo">Pidge grows up</h2>
+  <ol class="stages" id="stages"></ol>
+  <a class="btn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">HELP PIDGE EVOLVE = FOLLOW @pidgeparis</a>
+</div></dialog>
+
+<dialog class="sheet" id="goalsheet" aria-labelledby="t-goals"><div class="in">
+  <button type="button" class="close" aria-label="Close">×</button>
+  <h2 id="t-goals">Community goals</h2>
+  <p>Reach a goal together. Unlock a special video.</p>
+  <ul class="cards" id="goals"></ul>
+  <a class="btn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">UNLOCK THE NEXT VIDEO = FOLLOW @pidgeparis</a>
+</div></dialog>
 
 <div class="banner" id="banner" role="status" aria-live="polite"></div>
-<div class="party" id="party" hidden><div><canvas class="mirror" width="640" height="640" aria-hidden="true"></canvas><p class="p1"></p><p class="p2"></p><button type="button" class="btn white">BACK TO PIDGE</button></div></div>
+<div class="party" id="party" hidden><div><canvas class="mirror" width="640" height="640" aria-hidden="true"></canvas><p class="p1"></p><p class="p2"></p><button type="button" class="btn">BACK TO PIDGE</button></div></div>
 <canvas id="fx" aria-hidden="true"></canvas>
 <noscript><p class="nogl">Please turn on JavaScript to meet Pidge.</p></noscript>
 <script type="module" src="app.js"></script>

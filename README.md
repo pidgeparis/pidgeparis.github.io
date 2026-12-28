@@ -19,4 +19,4 @@ All the numbers come from one file: `data.json`. The page reads it again every 6
 
 Local preview: `python3 -m http.server 8123`, then http://localhost:8123
 
-Credits: three.js (MIT), Anton font (OFL).
+Credits: three.js (MIT), Inter font (OFL).
