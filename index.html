@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PIDGE — the Paris pigeon</title>
+<meta name="description" content="Pidge lives here. Feed him, keep him alive, make him grow. The community feeds him. The community makes him grow.">
+<meta name="theme-color" content="#a9d3ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='38' r='22' fill='%236d7788'/%3E%3Cellipse cx='29' cy='17' rx='23' ry='10' fill='%23c42a26'/%3E%3Ccircle cx='24' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='41' cy='35' r='6' fill='%23fff'/%3E%3Ccircle cx='25' cy='35' r='3.6' fill='%231c1f3b'/%3E%3Ccircle cx='40' cy='35' r='3.6' fill='%231c1f3b'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<!-- ANALYTICS_ICI : coller la ligne GoatCounter juste sous ce commentaire (voir README.md, « Statistiques »). Sans cookie, sans bandeau. -->
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="heart" viewBox="0 0 24 22"><path d="M12 21C5 15.5 1.5 11.5 1.5 7.2 1.5 3.9 4 1.5 7 1.500c2 0 3.9 1.1 5 3 1.100-1.9 3-3 5-3 3 0 5.5 2.4 5.5 5.7 0 4.300-3.5 8.300-10.5 13.800z"/></symbol><symbol id="lock" viewBox="0 0 24 28"><path d="M5 12V8a7 7 0 0 1 14 0v4h1.500A1.5 1.5 0 0 1 22 13.500v12A1.5 1.5 0 0 1 20.5 27h-17A1.5 1.5 0 0 1 2 25.500v-12A1.5 1.5 0 0 1 3.5 12zm3.5 0h7V8a3.5 3.5 0 0 0-7 0z"/></symbol></svg>
+
+<main>
+<section class="hero" id="top">
+  <svg class="paris" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g transform="translate(0 -118)">
+    <g fill="#8fb4d6" opacity=".85" fill-rule="evenodd"><path d="M714 118h4l1 26 4 40h5v8h-4c2 50 7 92 15 132h7v11h-5c10 62 30 118 66 170h-49c-4-38-20-58-42-58s-38 20-42 58h-49c36-52 56-108 66-170h-5v-11h7c8-40 13-82 15-132h-4v-8h5l4-40zM702 335c-3 22-8 43-15 62h58c-7-19-12-40-15-62zM712 215l-7 98h22l-7-98z"/></g>
+    <g fill="#7f9fc4"><path d="M0 520V392l40-46h150l34 46v128zM250 520V372l34-40h128l30 40v148zM470 520V400l30-34h170l30 34v120zM720 520V384l30-38h110l28 38v136zM1030 520V378l34-42h136v184z"/><path d="M62 346v-34h26v34zM150 346v-26h18v26zM310 332v-32h22v32zM560 366v-30h30v30zM780 346v-34h20v34zM1090 336v-30h28v30z"/></g>
+    <g fill="#c98f6b"><path d="M64 312v-14h8v14zM76 312v-14h8v14zM312 300v-13h7v13zM322 300v-13h7v13zM564 336v-13h8v13zM576 336v-13h8v13zM782 312v-13h7v13zM791 312v-13h7v13zM1094 306v-13h8v13zM1106 306v-13h8v13z"/></g>
+    <g fill="#ffe3a3" opacity=".9"><path d="M60 374h20v26H60zM110 374h20v26h-20zM300 362h18v24h-18zM350 362h18v24h-18zM520 394h20v24h-20zM620 394h20v24h-20zM770 374h18v24h-18zM820 374h18v24h-18zM1080 366h20v26h-20zM1140 366h20v26h-20z"/></g>
+    </g>
+    <path fill="#e8c497" d="M0 520V322h1200v198z"/><path fill="#fbe3bd" d="M0 322h1200v14H0z"/><path fill="none" stroke="#d3a873" stroke-width="3" d="M0 408h1200M0 470h1200M120 336l-44 184M330 336l-24 184M520 336l-9 184M690 336l11 184M880 336l26 184M1080 336l44 184"/>
+  </svg>
+  <button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 28 24" aria-hidden="true"><path fill="currentColor" d="M2 8h5l7-6v20l-7-6H2z"/><path class="on" d="M18 7.5c2.5 2.5 2.5 6.5 0 9M21.5 4c4.5 4.5 4.5 11.5 0 16"/><path class="off" d="M18.5 8.5l7 7M25.5 8.5l-7 7"/></svg></button>
+  <header>
+    <h1><b>PIDGE</b> <span>the Paris pigeon</span></h1>
+    <p class="lead">The community feeds him. The community makes him grow.</p>
+  </header>
+  <div class="stage" id="stage">
+    <div class="life"><div class="hearts" id="hearts" role="img" aria-label="Pidge's life"></div><p>Every unfollow costs Pidge 1 <svg class="mini-heart" aria-label="heart"><use href="#heart"/></svg></p></div>
+    <canvas id="pidge" tabindex="0" role="button" aria-label="Pidge, a 3D pigeon. Tap him."></canvas>
+    <p class="bubble" id="bubble" role="status"></p>
+    <p class="nogl" id="nogl" hidden>Pidge needs a browser with 3D to show up. His counters still work below.</p>
+  </div>
+  <div class="play"><button type="button" id="feed" class="btn yellow">FEED PIDGE</button><button type="button" id="coo" class="btn white">COO</button></div>
+</section>
+
+<section class="panel food" aria-labelledby="t-food">
+  <h2 id="t-food">TODAY'S FOOD</h2>
+  <div class="loaf" id="food" role="progressbar" aria-labelledby="t-food"><i></i><em></em></div>
+  <p class="count"><b id="likes">–</b> / <span id="likesGoal">500</span> likes today</p>
+  <p class="yum" id="yum" aria-live="polite"></p>
+  <a class="btn red big" id="likeBtn" target="_blank" rel="noopener"><span>FEED PIDGE = LIKE TODAY'S REEL&nbsp;<svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></span></a>
+</section>
+
+<section class="panel survival" aria-labelledby="t-surv">
+  <h2 id="t-surv">TODAY'S SURVIVAL</h2>
+  <div class="meter" id="surv" role="progressbar" aria-labelledby="t-surv"><i></i></div>
+  <p class="count"><b id="newF">–</b> / <span id="newGoal">5</span> new followers today</p>
+  <p class="note" id="survNote"></p>
+  <a class="btn yellow big" id="saveBtn" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">SAVE PIDGE = FOLLOW @pidgeparis</a>
+</section>
+
+<section class="panel evolve" aria-labelledby="t-evo">
+  <h2 id="t-evo">PIDGE GROWS UP</h2>
+  <p class="count"><b id="followers">–</b> followers</p>
+  <p class="note" id="nextStage"></p>
+  <ol class="stages" id="stages"></ol>
+  <a class="btn red big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">HELP PIDGE EVOLVE = FOLLOW @pidgeparis</a>
+</section>
+
+<section class="panel goals" aria-labelledby="t-goals">
+  <h2 id="t-goals">COMMUNITY GOALS</h2>
+  <p class="note">Reach a goal together. Unlock a special video.</p>
+  <ul class="cards" id="goals"></ul>
+  <a class="btn yellow big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">UNLOCK THE NEXT VIDEO = FOLLOW @pidgeparis</a>
+</section>
+
+<section class="panel reel" aria-labelledby="t-reel">
+  <h2 id="t-reel">TODAY'S REEL</h2>
+  <a class="ticket" id="reel" target="_blank" rel="noopener"><img id="reelPic" alt="" width="150" height="150"><span><b id="reelTitle">Watch it on Instagram</b><small id="reelDate"></small></span></a>
+</section>
+</main>
+
+<footer>
+  <a class="btn white big" href="https://www.instagram.com/pidgeparis/" target="_blank" rel="noopener">Follow @pidgeparis</a>
+  <p id="updated"></p>
+  <p class="credits">Made in Paris for @pidgeparis. 3D: three.js (MIT). Font: Anton (OFL).</p>
+</footer>
+
+<div class="banner" id="banner" role="status" aria-live="polite"></div>
+<div class="party" id="party" hidden><div><canvas class="mirror" width="640" height="640" aria-hidden="true"></canvas><p class="p1"></p><p class="p2"></p><button type="button" class="btn white">BACK TO PIDGE</button></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<noscript><p class="nogl">Please turn on JavaScript to meet Pidge.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

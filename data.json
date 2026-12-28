@@ -1,0 +1,30 @@
+{
+  "likes_today": 342,
+  "likes_goal": 500,
+  "followers": 47,
+  "new_followers_today": 3,
+  "daily_follower_goal_override": null,
+  "unfollows_today": 1,
+  "day_status": "alive",
+  "reel_url": "",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T21:00:00+01:00",
+  "goals": [
+    { "followers_target": 100, "title": "Pidge's first night in Paris", "status": "LOCKED", "video_url": "" },
+    { "followers_target": 250, "title": "Pidge meets the Eiffel Tower at sunrise", "status": "LOCKED", "video_url": "" },
+    { "followers_target": 500, "title": "Pidge's secret Paris tour", "status": "LOCKED", "video_url": "" },
+    { "followers_target": 1000, "title": "THE BIG PIDGE MOVIE", "status": "LOCKED", "video_url": "" }
+  ],
+  "stages": [
+    { "followers": 0, "name": "Baby Pidge", "accessory": "none" },
+    { "followers": 50, "name": "Pidge", "accessory": "beret" },
+    { "followers": 100, "name": "Scarf Pidge", "accessory": "scarf" },
+    { "followers": 500, "name": "Super Pidge", "accessory": "cape" },
+    { "followers": 1000, "name": "King Pidge", "accessory": "crown" },
+    { "followers": 2500, "name": "Explorer Pidge", "accessory": "explorer" },
+    { "followers": 5000, "name": "Chef Pidge", "accessory": "chef" },
+    { "followers": 10000, "name": "Golden Pidge", "accessory": "golden" },
+    { "followers": 50000, "name": "Diamond Pidge", "accessory": "diamond" },
+    { "followers": 100000, "name": "LEGENDARY PIDGE", "accessory": "legendary" }
+  ]
+}
