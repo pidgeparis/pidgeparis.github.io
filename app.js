@@ -98,8 +98,8 @@ async function start() {
 const poke = () => { if (!pidge) return; pidge.poke(); say(D && D.health === 'critical' ? 'Coo… please help…' : 'Coo ?!', 1700); cooSound(); };
 canvas.addEventListener('click', e => { const r = canvas.getBoundingClientRect(); if (pidge && pidge.touche(e.clientX - r.left, e.clientY - r.top, r.width, r.height)) poke(); }); canvas.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); poke(); } });
 $('#coo').onclick = () => { pidge && pidge.coo(); say('Coo coo-roo…', 2300); cooSound(); };
-/* statistiques : deux clics comptés, sans cookie. Sans effet tant que le code ANALYTICS_ICI n'est pas posé. */
-for (const [id, path, title] of [['#likeBtn', 'click-feed-like-reel', "FEED PIDGE = LIKE TODAY'S REEL"], ['#saveBtn', 'click-save-follow', 'SAVE PIDGE = FOLLOW']]) $(id).addEventListener('click', () => { try { window.goatcounter?.count?.({ path, title, event: true }); } catch {} });
+/* statistiques : deux clics comptés, sans cookie. */
+for (const [id, path, title] of [['#likeBtn', 'event/feed-pidge', "FEED PIDGE = LIKE TODAY'S REEL"], ['#saveBtn', 'event/follow', 'SAVE PIDGE = FOLLOW']]) $(id).addEventListener('click', () => { try { window.goatcounter?.count?.({ path, title, event: true }); } catch {} });
 let snack = 0; $('#feed').onclick = () => { const bar = $('#food em'); pidge && pidge.feed(() => { say('Yum! Merci!', 1900); cooSound(); setTimeout(() => say('A real like fills me up for good!', 3000), 2000); }); if (!D) return; /* bouchée visible sur la jauge, sans jamais changer le vrai compteur */ const at = clamp(D.food * 100, 0, 92); bar.style.left = at + '%'; snack = Math.min(snack + 4, 100 - at, 14); bar.style.width = snack + '%'; $('#yum').textContent = "Yum, a snack! A real like fills him up for good."; clearTimeout(bar.t); bar.t = setTimeout(() => { snack = 0; bar.style.width = 0; $('#yum').textContent = ''; }, 7000); };
 /* fiches : évolution et goals en détail */
 for (const b of document.querySelectorAll('[data-sheet]')) b.onclick = () => $('#' + b.dataset.sheet).showModal();
